@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | Nikhil Panchal</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect rx='20' width='100' height='100' fill='%231a2744'/%3E%3Ctext x='50' y='68' font-size='52' font-weight='bold' fill='white' text-anchor='middle' font-family='system-ui'%3ENP%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            background: #f8f9fb;
+            color: #2d3748;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 24px;
+        }
+
+        .error-container {
+            max-width: 520px;
+        }
+
+        .error-code {
+            font-size: 8rem;
+            font-weight: 700;
+            color: #1a2744;
+            line-height: 1;
+            letter-spacing: -4px;
+            opacity: 0.12;
+        }
+
+        .error-title {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: #1a2744;
+            margin-top: -16px;
+            margin-bottom: 12px;
+        }
+
+        .error-message {
+            font-size: 1.05rem;
+            color: #64748b;
+            line-height: 1.6;
+            margin-bottom: 32px;
+        }
+
+        .error-actions {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+        }
+
+        .btn-primary {
+            background: #1a2744;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #2a3f6a;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(26, 39, 68, 0.3);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: #1a2744;
+            border: 2px solid #d1d5db;
+        }
+
+        .btn-outline:hover {
+            border-color: #1a2744;
+            background: rgba(26, 39, 68, 0.04);
+        }
+
+        .error-logo {
+            margin-top: 48px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #1a2744;
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            body { background: #0f1319; color: #e4e8ee; }
+            .error-code { color: #6b8cc4; }
+            .error-title { color: #e4e8ee; }
+            .error-message { color: #8896a7; }
+            .btn-primary { background: #6b8cc4; color: #0f1319; }
+            .btn-primary:hover { background: #8ba8d8; box-shadow: 0 4px 12px rgba(107, 140, 196, 0.3); }
+            .btn-outline { color: #e4e8ee; border-color: #2e3a4e; }
+            .btn-outline:hover { border-color: #6b8cc4; background: rgba(107, 140, 196, 0.08); }
+            .error-logo { color: #e4e8ee; }
+        }
+    </style>
+</head>
+<body>
+    <div class="error-container">
+        <div class="error-code">404</div>
+        <h1 class="error-title">Page not found</h1>
+        <p class="error-message">The page you're looking for doesn't exist or has been moved. Let's get you back on track.</p>
+        <div class="error-actions">
+            <a href="/" class="btn btn-primary">Back to Portfolio</a>
+            <a href="/#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+        <a href="/" class="error-logo">NP</a>
+    </div>
+</body>
+</html>
