@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-
-# UPDATE: Replace with your actual domain once deployed
-Sitemap: https://yourdomain.com/sitemap.xml
